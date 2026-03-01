@@ -17,7 +17,7 @@ class CustomElevatedButton extends StatelessWidget {
       child: ElevatedButton(
         onPressed: onPressed,
         style: ElevatedButton.styleFrom(
-          backgroundColor: const Color(0xFF4DBE7A),
+          backgroundColor: const Color(0xFF4BC17E),
           padding: const EdgeInsets.symmetric(vertical: 5),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
         ),

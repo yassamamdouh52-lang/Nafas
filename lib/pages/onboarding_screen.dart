@@ -19,7 +19,7 @@ class onboardingscreen extends StatelessWidget {
            child: Text ("Your future is determined by you; the important thing is to know how to choose wisely.",style: TextStyle(fontWeight: FontWeight.bold,fontSize: 20),),
          ),
           const Spacer(flex: 1,),
-          CustomElevatedButton(text: 'Next', onPressed: () {}),
+          CustomElevatedButton(text: 'Next',  onPressed: () {}),
         ],
       ),
     );
