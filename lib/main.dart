@@ -1,17 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:nafa/pages/login_screen.dart';
-import 'package:nafa/pages/onboarding_screen.dart';
-import 'package:nafa/pages/register_user_screen.dart';
+import 'package:nafa/core/routing/app_router.dart';
+import 'package:nafa/core/routing/routes.dart';
 
 void main() {
-  runApp(const nafas());
+  runApp(const Nafas());
 }
 
-class nafas extends StatelessWidget {
-  const nafas({super.key});
+class Nafas extends StatelessWidget {
+  const Nafas({super.key});
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
 
 debugShowCheckedModeBanner: false,
-      home: RegisterUserScreen(),   );}}
+  initialRoute: AppRoutes.registerUserScreen,
+   onGenerateRoute: AppRouter().generateRoute,
+    );}}

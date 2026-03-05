@@ -1,5 +1,9 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:nafa/core/constants/app_colors.dart';
+import 'package:nafa/core/constants/app_strings.dart';
+import 'package:nafa/core/routing/routes.dart';
+
 
 class LoginTextRow extends StatelessWidget {
   const LoginTextRow({super.key});
@@ -11,11 +15,8 @@ class LoginTextRow extends StatelessWidget {
       children: [
         Text('Already a member? '),
         GestureDetector(
-          onTap: () => print('Navigate to Log In'),
-          child: Text(
-            'Log In',
-            style: TextStyle(color: Colors.green, fontWeight: FontWeight.bold),
-          ),
+          onTap: () => ( Navigator.pushNamed(context,AppRoutes.loginScreen ) ),
+          child: Text(AppStrings.login,style: TextStyle(fontSize: 15,fontWeight: FontWeight.bold,color: AppColors.green),),
         ),
       ],
     );

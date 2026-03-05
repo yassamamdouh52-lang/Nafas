@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:nafa/core/widgets/email_field.dart';
-import 'package:nafa/core/widgets/password_field.dart';
-import '../core/widgets/custom_ElevatedButton.dart';
+import 'package:nafa/core/constants/app_images.dart';
+import 'package:nafa/core/constants/app_strings.dart';
+import 'package:nafa/core/widgets/custom_text.dart';
+import 'package:nafa/features/presentation/screens/widget/email_field.dart';
+import 'package:nafa/features/presentation/screens/widget/password_field.dart';
+
+import '../../../core/widgets/custom_elevated_button.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -9,10 +13,12 @@ class LoginScreen extends StatefulWidget {
   @override
   State<LoginScreen> createState() => _LoginScreenState();
 }
+
 class _LoginScreenState extends State<LoginScreen> {
   final _formKey = GlobalKey<FormState>();
   final emailController = TextEditingController();
   final passwordController = TextEditingController();
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -25,8 +31,8 @@ class _LoginScreenState extends State<LoginScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Image.asset("assets/images/nafa.png"),
-                Text("Login", style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),),
+                Image.asset(AppImages.nafas),
+                const CustomText(text: AppStrings.login, color: Colors.white),
                 const SizedBox(height: 40),
                 EmailField(controller: emailController),
                 const SizedBox(height: 20),
@@ -34,9 +40,11 @@ class _LoginScreenState extends State<LoginScreen> {
                 SizedBox(height: 40),
                 CustomElevatedButton(
                   onPressed: () {
-                    if (_formKey.currentState!.validate()) {print('Good');}
-                    },
-                  text: 'Login',
+                    if (_formKey.currentState!.validate()) {
+                      print('Good');
+                    }
+                  },
+                  text: AppStrings.login,
                 ),
               ],
             ),

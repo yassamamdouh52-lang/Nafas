@@ -1,11 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:nafa/core/widgets/phone_filed.dart';
-import 'package:nafa/core/widgets/confirm%20_password_filed.dart';
-import 'package:nafa/core/widgets/email_field.dart';
-import 'package:nafa/core/widgets/name_filed.dart';
-import 'package:nafa/core/widgets/password_field.dart';
-import '../core/widgets/custom_ElevatedButton.dart';
-import '../core/widgets/social_login_section.dart';
+import 'package:nafa/core/constants/app_colors.dart';
+import 'package:nafa/core/constants/app_images.dart';
+import 'package:nafa/core/constants/app_strings.dart';
+import 'package:nafa/core/widgets/custom_text.dart';
+import 'package:nafa/features/presentation/screens/widget/phone_filed.dart';
+import 'package:nafa/features/presentation/screens/widget/confirm%20_password_filed.dart';
+import 'package:nafa/features/presentation/screens/widget/email_field.dart';
+import 'package:nafa/features/presentation/screens/widget/name_filed.dart';
+import 'package:nafa/features/presentation/screens/widget/password_field.dart';
+import '../../../core/widgets/custom_elevated_button.dart';
+import '../../../core/widgets/social_login_section.dart';
 
 class RegisterUserScreen extends StatefulWidget {
   const RegisterUserScreen({super.key});
@@ -30,8 +34,8 @@ class _RegisterUserScreen extends State<RegisterUserScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Center(child: Image.asset("assets/images/user.png")),
-                Text("Register", style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),),
+                Center(child: Image.asset(AppImages.register)),
+                CustomText(text: AppStrings.register, color: AppColors.white),
                 const SizedBox(height: 13),
                 NameFiled(),
                 const SizedBox(height: 13),
@@ -47,7 +51,7 @@ class _RegisterUserScreen extends State<RegisterUserScreen> {
                   onPressed: () {
                     if (_formKey.currentState!.validate()) { print('Passwords match!');}
                   },
-                  text: 'Register',
+                  text: AppStrings.register,
                 ),
                 SocialLoginSection(),
               ],

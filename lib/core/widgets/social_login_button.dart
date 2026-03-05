@@ -2,7 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class SocialLoginButton extends StatelessWidget {
-  final String assetPath; // path to logo image
+  final String assetPath;
   final VoidCallback onPressed;
 
   const SocialLoginButton({

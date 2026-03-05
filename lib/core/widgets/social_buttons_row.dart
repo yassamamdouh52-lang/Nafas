@@ -11,15 +11,15 @@ class SocialButtonsRow extends StatelessWidget {
       children: [
         SocialLoginButton(
           assetPath: 'assets/icons/google1.png',
-          onPressed: () => print('Login with Google'),
+          onPressed: () => print(""),
         ),
         SocialLoginButton(
           assetPath: 'assets/icons/apple.png',
-          onPressed: () => print('Login with Apple'),
+          onPressed: () => print(""),
         ),
         SocialLoginButton(
           assetPath: 'assets/icons/facebook1.png',
-          onPressed: () => print('Login with Facebook'),
+          onPressed: () => print(""),
         ),
       ],
     );

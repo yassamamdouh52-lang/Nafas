@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'custom_form_field.dart';
+import '../../../../core/widgets/custom_form_field.dart';
 
 class EmailField extends StatelessWidget {
   const EmailField({super.key, required this.controller});

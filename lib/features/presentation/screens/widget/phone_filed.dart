@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
-import 'custom_form_field.dart';
+import '../../../../core/widgets/custom_form_field.dart';
 
-class NameFiled extends StatelessWidget {
-  const NameFiled({super.key,});
+class PhoneFiled extends StatelessWidget {
+  const  PhoneFiled({super.key,});
 
 
   @override
   Widget build(BuildContext context) {
     return CustomTextFormField(
-      hintText: 'Name',
+      hintText: 'Phone',
       prefixIcon: Icons.person,
       validator: (value) {
         if (value == null || value.isEmpty) {
-          return 'Name is required';
+          return 'Phone is required';
         }
         return null;
       },
